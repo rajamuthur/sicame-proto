@@ -1,0 +1,35 @@
+PASS  lands on dashboard  [dashboard]
+PASS  receipt banner present
+PASS  PER BATCH chip active
+PASS  setup screen default  [setup]
+PASS  WO select 2 open WOs (+placeholder)
+PASS  nav counts  [{"items":"4","manufacturers":"2","uom":"3","moulds":"3","workorders":"2"}]
+PASS  md items = 4 rows  [4]
+PASS  md manufacturers = 2 rows  [2]
+PASS  md uom = 3 rows  [3]
+PASS  md moulds = 3 rows  [3]
+PASS  md workorders = 2 rows  [2]
+PASS  title updates  [Moulds & Cavities]
+PASS  add modal opens
+PASS  modal closed after save
+PASS  items now 5 rows
+PASS  new NEWX row shown
+PASS  items nav count = 5
+PASS  edit persisted in table
+PASS  cancel/close removes modal
+PASS  start btn enabled
+PASS  preview shows part
+PASS  -> awaiting_receipt  [awaiting_receipt]
+PASS  19848 reaches wo_complete  [guard=9]
+PASS  8 batches processed  [8]
+PASS  1 pallet generated  [1]
+PASS  complete shows WO 19848
+PASS  complete shows 8,000 parts
+PASS  complete shows 8 SAP receipts
+PASS  reset -> setup
+PASS  19849 completes
+PASS  19849 = 2 batches  [2]
+PASS  19849 shows 2,000 parts
+
+ERRORS: none
+SUMMARY: 32 pass / 0 fail

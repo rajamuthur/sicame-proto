@@ -1,0 +1,31 @@
+── PROTOTYPE B ──
+PASS  B lands dashboard
+PASS  B PER PALLET chip active  [Per Pallet]
+PASS  B proto pill per-pallet
+PASS  B items 4 rows
+PASS  B workorders 2 rows
+PASS  B starts at awaiting_receipt  [awaiting_receipt]
+PASS  B 19848 completes  [guard=10]
+PASS  B only ONE receipt entered for 8 batches  [1 receipt screens]
+PASS  B complete shows 1 SAP receipt
+PASS  B complete WO 19848
+PASS  B no JS errors
+── PROTOTYPE C ──
+PASS  C lands dashboard
+PASS  C OPERATOR chip active  [Operator]
+PASS  C proto pill operator
+PASS  C moulds 3 rows
+PASS  C starts at awaiting_receipt  [awaiting_receipt]
+PASS  C -> awaiting_ok after set receipt  [awaiting_ok]
+PASS  C switch button present on OK
+PASS  C 19848 completes (no switch)  [guard=9]
+PASS  C complete shows 1 SAP receipt
+PASS  C at OK before switch  [awaiting_ok]
+PASS  C switch -> awaiting_receipt  [awaiting_receipt]
+PASS  C cancel button shown when switching
+PASS  C back to awaiting_ok after switch  [awaiting_ok]
+PASS  C completes after switch
+PASS  C shows 2 SAP receipts after switch
+PASS  C no JS errors
+
+SUMMARY: 27 pass / 0 fail
